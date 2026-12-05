@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Odkrywaj świat druku 3D — pomysły, modele i projekty.">
+  <title>Wilczy Warsztat 3D</title>
+  <style>
+    :root { color-scheme: dark; --bg:#101827; --panel:#192437; --text:#f3f6fb; --muted:#bdc8d8; --accent:#76e4b5; --blue:#84baff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,sans-serif; }
+    a { color:inherit; }
+    header { padding:20px max(6vw,24px); display:flex; justify-content:space-between; align-items:center; gap:20px; border-bottom:1px solid #ffffff18; }
+    .logo { font-weight:800; font-size:1.15rem; text-decoration:none; }
+    .logo span { color:var(--accent); }
+    nav { display:flex; gap:22px; }
+    nav a { color:var(--muted); text-decoration:none; }
+    nav a:hover { color:var(--accent); }
+    .hero { max-width:1100px; margin:auto; padding:90px 24px 80px; display:grid; grid-template-columns:1.3fr .7fr; align-items:center; gap:50px; }
+    .tag { display:inline-block; color:var(--accent); background:#76e4b516; border:1px solid #76e4b54a; padding:6px 12px; border-radius:999px; font-size:.9rem; }
+    h1 { font-size:clamp(2.5rem,7vw,5rem); line-height:1.05; margin:20px 0; }
+    h1 span { color:var(--accent); }
+    .hero p { color:var(--muted); max-width:590px; font-size:1.12rem; }
+    .button { display:inline-block; margin-top:16px; padding:12px 19px; border-radius:12px; background:var(--accent); color:#102019; font-weight:800; text-decoration:none; }
+    .printer { min-height:300px; display:grid; place-items:center; font-size:clamp(8rem,20vw,13rem); background:radial-gradient(circle,#76e4b52b,transparent 68%); }
+    section { padding:65px 24px; }
+    .inner { max-width:1100px; margin:auto; }
+    h2 { font-size:clamp(1.8rem,4vw,2.7rem); margin:0 0 12px; }
+    .intro { color:var(--muted); margin:0 0 28px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:var(--panel); border:1px solid #ffffff12; border-radius:18px; padding:24px; }
+    .card .icon { font-size:2rem; }
+    .card h3 { margin:12px 0 8px; }
+    .card p { color:var(--muted); margin:0; }
+    .safety { background:#141f30; }
+    .safety ul { padding-left:22px; color:var(--muted); }
+    .safety li { padding:5px 0; }
+    .contact { text-align:center; padding:75px 24px 90px; }
+    .discord { display:inline-block; margin-top:10px; padding:14px 20px; border:1px solid #84baff77; border-radius:12px; background:#84baff18; color:var(--blue); font-size:1.1rem; font-weight:800; }
+    footer { text-align:center; padding:22px; color:var(--muted); border-top:1px solid #ffffff18; }
+    @media (max-width:720px) {
+      header { align-items:flex-start; flex-direction:column; }
+      nav { flex-wrap:wrap; }
+      .hero { grid-template-columns:1fr; padding-top:60px; gap:10px; }
+      .printer { min-height:180px; }
+      .cards { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#" aria-label="Strona główna"><span>🐺 Wilczy</span> Warsztat 3D</a>
+    <nav aria-label="Menu">
+      <a href="#projekty">Projekty</a>
+      <a href="#druk3d">Druk 3D</a>
+      <a href="#kontakt">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="tag">Pomysły, modele i druk 3D</span>
+        <h1>Małe pomysły.<br><span>Wielkie wydruki.</span></h1>
+        <p>Cześć! To miejsce o projektowaniu i drukowaniu modeli 3D. Zobacz, co można stworzyć i znajdź pomysł na kolejny projekt.</p>
+        <a class="button" href="#projekty">Zobacz projekty</a>
+      </div>
+      <div class="printer" aria-hidden="true">🖨️</div>
+    </section>
+
+    <section id="projekty">
+      <div class="inner">
+        <h2>Co można wydrukować?</h2>
+        <p class="intro">Od prostych drobiazgów po własne, niepowtarzalne projekty.</p>
+        <div class="cards">
+          <article class="card"><div class="icon">🧩</div><h3>Przydatne rzeczy</h3><p>Uchwyty, organizery, podstawki i inne pomysłowe akcesoria.</p></article>
+          <article class="card"><div class="icon">🐉</div><h3>Figurki i ozdoby</h3><p>Fantastyczne postacie, dekoracje i modele do kolekcji.</p></article>
+          <article class="card"><div class="icon">⚙️</div><h3>Własne projekty</h3><p>Rzeczy zaprojektowane po swojemu — od pomysłu do gotowego wydruku.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety" id="druk3d">
+      <div class="inner">
+        <h2>Druk 3D — jak to działa?</h2>
+        <p class="intro">Drukarka buduje przedmiot warstwa po warstwie, korzystając z modelu 3D i filamentu.</p>
+        <ul>
+          <li>Najpierw wybiera się lub tworzy model 3D.</li>
+          <li>Program przygotowuje model do wydruku.</li>
+          <li>Drukarka układa kolejne warstwy, aż powstanie gotowy przedmiot.</li>
+          <li>Dysza i stół drukarki mogą być bardzo gorące — nie dotykaj ich podczas pracy.</li>
+          <li>Używaj drukarki zgodnie z instrukcją i zasadami bezpieczeństwa.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <h2>Masz pomysł? Pogadajmy na Discordzie!</h2>
+      <p class="intro">Znajdziesz mnie pod nickiem:</p>
+      <div class="discord">wilczek656</div>
+    </section>
+  </main>
+
+  <footer>Wilczy Warsztat 3D · Drukuj pomysły, twórz po swojemu</footer>
+</body>
+</html>
